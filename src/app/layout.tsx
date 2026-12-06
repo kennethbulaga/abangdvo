@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "AbangDVO — Davao Boarding House & Pad Vacancy Map",
   description:
-    "Find real, verified boarding houses, bedspaces, and solo rooms in Roxas–Obrero–Bajada, Davao City with upfront utility rates and flood-zone context.",
+    "Find real, verified boarding houses, bedspaces, and solo rooms in Roxas–Obrero–Bajada and Matina–Ecoland, Davao City with upfront utility rates and flood-zone context.",
 };
 
 export const viewport: Viewport = {
