@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AbangDVO
 
-## Getting Started
+Interactive boarding house, bedspace, solo room, and studio pad vacancy map for Davao City. Built for students and IT-BPM workers who want real, currently available rooms with upfront rent, utility terms, and flood-hazard context instead of unsearchable Facebook group posts.
 
-First, run the development server:
+Status: V1 Beta in active development, starting with the Roxas, Obrero, and Bajada corridor (AdDU, USEP, and Bajada BPO hubs).
+
+## What it does
+
+- Displays verified vacant rooms on a MapLibre GL JS v6 canvas using OpenFreeMap vector tiles.
+- Filters listings by room type (bedspace, solo room, studio pad), monthly budget, gender policy, own CR, Wi-Fi, and curfew rules.
+- Toggles a public flood-hazard GeoJSON overlay on demand so mobile data stays light on initial load.
+- Shows upfront move-in terms, electricity and water setup (including optional sub-meter kWh rates), lazy-loaded WebP photos, and a reminder not to send GCash reservation fees before viewing a room in person.
+- Hides stale listings automatically after 21 days without verification and flips listings to `likely_full` after two independent community reports.
+- Gives landlords a passwordless manage link (`/manage/[token]`) to toggle between vacant and full or update rates without creating an account.
+
+## Tech stack
+
+- Next.js 16 (App Router, `cacheComponents`, Turbopack) and React 19
+- Strict TypeScript and Zod v4
+- Tailwind CSS v4 and shadcn/ui (`base-nova`)
+- MapLibre GL JS v6 and OpenFreeMap vector tiles
+- Supabase (PostgreSQL, Row Level Security, Storage)
+- Upstash Redis (sliding-window rate limiting for flags and submissions)
+
+## Local development
+
+Prerequisites: Node.js 20+, `pnpm`, and a Supabase project.
+
+1. Install dependencies:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Copy `.env.example` to `.env.local` and fill in your keys:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cp .env.example .env.local
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Upstash Redis keys are optional during local development. When unset, rate limiting logs a one-time warning and allows requests through.
 
-## Learn More
+3. Start the dev server:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+pnpm dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open `http://localhost:3000`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project docs
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `abangdvo_master_blueprint.md` covers the V1 product scope, seeding rules, and Postgres schema.
+- `DESIGN.md` defines the color tokens, MapLibre pin styles, and mobile drawer rules.
+- `PRODUCT.md` records the product constraints and target corridor.
+- `AGENTS.md` holds coding and workflow instructions for AI coding assistants.
