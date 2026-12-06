@@ -18,7 +18,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## Sources of Truth
 
-* `PRODUCT.md` — Product scope, Roxas–Obrero–Bajada V1 corridor lock, and launch rules.
+* `PRODUCT.md` — Product scope, Roxas–Obrero–Bajada & Matina–Ecoland V1 corridor lock, and launch rules.
 * `DESIGN.md` — Visual world, `oklch` tokens, and hard UI bans (always wins for UI).
 * `abangdvo_master_blueprint.md` — Supabase schema/RLS, security logic, and feature spec.
 
@@ -97,3 +97,6 @@ Next.js 16 (`cacheComponents: true`, App Router, Turbopack), React 19, Strict Ty
 * Never use deprecated `auth.role()` in RLS policies; always use `TO anon` / `TO authenticated`.
 * Never load flood-hazard GeoJSON on initial page load; fetch it conditionally when the flood layer toggle is enabled.
 * Never store MapLibre `Map` instances or viewport state in `useState`; keep them in `useRef`.
+* Call `setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString())` before `new Map()` in Turbopack/webpack, or tiles fail with a worker URL error.
+* Always pass mapped label children to `<SelectValue>{LABELS[val]}</SelectValue>` in `base-nova` `<Select>`s, or triggers render raw enum slugs.
+* Never use `backdrop-blur` on overlays or animate `height`/`filter` on drawers over MapLibre; use solid `bg-black/40` and GPU-only `transition-transform` with `[contain:layout_style_paint]`.

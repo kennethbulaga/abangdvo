@@ -10,7 +10,7 @@ The app addresses three recurring problems with local Facebook rental groups:
 - Upfront terms replace "PM for price" posts. Every listing shows monthly rent, move-in terms (1+1, 1+2, advance only), room type, gender policy, electricity and water setup (with optional sub-meter kWh rate), Wi-Fi inclusion, own CR vs. shared CR, and curfew rules.
 - Freshness checks prevent stale pins. Listings show when they were last verified, hide automatically after 21 days without confirmation, and flip to `likely_full` after two independent "I messaged them, it's full" reports.
 
-V1 launches with 25 to 30 real, verifiable rooms concentrated in one corridor (Roxas, Obrero, and Bajada) with zero sample listings.
+V1 launches with 25 to 30 real, verifiable rooms concentrated in two corridors (Roxas–Obrero–Bajada and Matina–Ecoland) with zero sample listings.
 
 ### Language and copy standard
 
@@ -31,7 +31,7 @@ Interface copy stays in plain English while keeping familiar local rental terms 
 - User accounts, login walls, or landlord dashboards.
 - In-app chat, booking, or payment gateways.
 - Multi-unit parent/child building schemas (landlords with both bedspaces and solo rooms submit one pin per room type).
-- City-wide coverage. V1 stays locked to the Roxas, Obrero, and Bajada corridor.
+- City-wide coverage. V1 stays locked to the Roxas–Obrero–Bajada and Matina–Ecoland corridors.
 
 ## 3. Seeding and launch plan
 

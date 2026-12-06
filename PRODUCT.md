@@ -13,7 +13,7 @@ web
 
 ## Product Purpose
 
-AbangDVO is a map-first local utility for finding real, currently vacant boarding houses, bedspaces, solo rooms, and studio pads in Davao City without digging through unsearchable Facebook group posts or falling for "PM for price" and reservation-fee scams. Success in V1 means shipping 25–30 real, verifiable listings in the **Roxas–Obrero–Bajada** corridor (AdDU / USEP / Bajada BPOs) with transparent upfront pricing, utility terms, and flood-hazard context.
+AbangDVO is a map-first local utility for finding real, currently vacant boarding houses, bedspaces, solo rooms, and studio pads in Davao City without digging through unsearchable Facebook group posts or falling for "PM for price" and reservation-fee scams. Success in V1 means shipping 25–30 real, verifiable listings in the **Roxas–Obrero–Bajada** (AdDU / USEP / Bajada BPOs) and **Matina–Ecoland** (UM / IT Park / SM Ecoland) corridors with transparent upfront pricing, utility terms, and flood-hazard context.
 
 ## Positioning
 
@@ -30,7 +30,7 @@ Unlike Facebook rental groups or generic listing boards, AbangDVO combines exact
 
 ## Capabilities and Constraints
 
-- **V1 Corridor Lock:** Strictly **Roxas–Obrero–Bajada** (AdDU / USEP / Bajada BPOs) with 25–30 real, verifiable rooms and zero placeholder/sample listings.
+- **V1 Corridor Lock:** Strictly **Roxas–Obrero–Bajada** (AdDU / USEP / Bajada BPOs) and **Matina–Ecoland** (UM / IT Park / SM Ecoland) with 25–30 real, verifiable rooms and zero placeholder/sample listings.
 - **Passwordless V1:** No user accounts, login walls, in-app chat, or payment gateways.
 - **Language:** English-first UI retaining standard local rental terms (*Bedspace*, *Own CR*, *Curfew*, *Sub-meter*). Optional short Bisaya helper hints *only* on the submission form and `/manage/[token]`.
 - **Trust & Privacy:** Permission-first outreach and public outbound links only (NPC Advisory 2026-01); 1-line anti-scam reminder directly above every contact CTA (*"Never send a GCash reservation fee before viewing the room in person."*).
@@ -45,7 +45,7 @@ Unlike Facebook rental groups or generic listing boards, AbangDVO combines exact
 ## Evidence on Hand
 
 - Product & technical architecture documented in `abangdvo_master_blueprint.md`.
-- V1 supply (25–30 real Roxas–Obrero–Bajada listings) is being seeded via permission-first Messenger outreach and public named dorms; future UI work must never fabricate sample listings or testimonials.
+- V1 supply (25–30 real Roxas–Obrero–Bajada and Matina–Ecoland listings) is being seeded via permission-first Messenger outreach and public named dorms; future UI work must never fabricate sample listings or testimonials.
 
 ## Product Principles
 
