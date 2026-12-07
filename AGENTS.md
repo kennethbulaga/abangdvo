@@ -36,10 +36,10 @@ Next.js 16 (`cacheComponents: true`, App Router, Turbopack), React 19, Strict Ty
 
 ## Design Guardrails (from DESIGN.md)
 
-* Light-mode only V1 (**Crisp Functional Utility**: solid `#FFFFFF` surfaces, `1px` `zinc-200` borders, tight elevation shadows on floating controls).
+* **Solid Two-Tier Materiality (Light & Dark Parity):** Warm paper/stone light mode + warm obsidian dark mode (`DESIGN.md` always wins). Floating map overlays use `.surface-floating` (100% solid `bg-white` / `dark:bg-[#161513]`, hairline `ring-1`, soft ambient shadow); cards, drawers, and sheets use borderless `--surface` on `--canvas` tonal layering.
 * **Hard bans:** Zero glassmorphism (`backdrop-blur`, translucent cards) over the MapLibre canvas; no luxury gradients or placeholder/sample listings.
-* **Semantic colors:** Monochrome `#09090B`/`#FFFFFF` base, emerald (`--verified`) exclusively for verified/active states, amber (`--flood-moderate`) / red (`--flood-high`) exclusively for flood zones & warnings/destructive actions.
-* **Typography & Touch:** `Geist` (`--font-geist-sans`) with `tabular-nums` on all PHP prices, kWh rates, and counts; `>= 44px` mobile touch targets.
+* **Semantic colors:** Warm ink/paper base (`#141414`/`#FFFFFF` light, `#F5F4F0`/`#111110` dark), Deep Pine (`--accent-brand` / `--verified`: `#1F6E58` light, `#34A885` dark) exclusively for verified/active states and focus rings, amber (`--flood-moderate`) / red (`--flood-high`) exclusively for flood zones & warnings/destructive actions.
+* **Typography & Touch:** `Inter` (`--font-inter`) with `-0.025em` heading tracking and `tabular-nums` on all PHP prices, kWh rates, and counts; `>= 44px` mobile touch targets.
 
 ## Codebase Map
 
